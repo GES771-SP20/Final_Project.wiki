@@ -8,4 +8,6 @@ https://www.e-education.psu.edu/geog585/node/701
 WMS Animator:
 https://docs.geoserver.org/stable/en/user/tutorials/animreflector.html
 
+https://docs.geoserver.org/stable/en/user/styling/sld/extensions/substitution.html#sld-variable-substitution
 
+WMS Time support geoserver
