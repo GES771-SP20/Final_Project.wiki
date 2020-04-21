@@ -5,5 +5,7 @@ Here's a good tutorial on use of python psycopg2 library to load csv data into a
 Serving and styling a WMS on geoserver:
 https://www.e-education.psu.edu/geog585/node/701
 
+WMS Animator:
+https://docs.geoserver.org/stable/en/user/tutorials/animreflector.html
 
 
