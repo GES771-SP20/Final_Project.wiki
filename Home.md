@@ -11,3 +11,5 @@ https://docs.geoserver.org/stable/en/user/tutorials/animreflector.html
 https://docs.geoserver.org/stable/en/user/styling/sld/extensions/substitution.html#sld-variable-substitution
 
 WMS Time support geoserver
+
+https://gis.stackexchange.com/questions/21433/finding-url-of-geoserver-layer
